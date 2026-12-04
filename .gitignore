@@ -1,0 +1,6 @@
+/target/
+/dist/
+/*.zip
+/*.zip.mp4
+/wallpaper-settings.ini
+/.wallpaper-settings-*.tmp
